@@ -1,0 +1,84 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: rgb(243, 162, 11);
+    padding: 10px;
+    
+}
+header h1{
+    color: white;
+}
+header h1 span{
+    background-color: rgb(81, 8, 250);
+    padding: 10px;
+    border-radius: 10px;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+header ul li a{
+    text-decoration: none;
+    color: azure;
+    font-size: 20px;
+}
+header ul li a:hover{
+    color: yellow;
+}
+.hero{
+    padding: 20px;
+    text-align: center;
+    background-image: url(../images/espace.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.hero h1{
+    color: orange;
+}
+.hero p{
+    color: beige;
+}
+.services{
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+    align-items: center;
+}
+.services div {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+}
+.servies div img {
+    border-radius: 20px;
+}
+div img {
+    height: 300px;
+}
+.contact { 
+    padding: 30px;
+    background-color: gray;
+}
+.contact div p a {
+    text-decoration: none;
+    color: orange;
+}
+footer{
+    background-color: black;
+    padding: 20px;
+    color: aliceblue;
+    text-align: center;
+}
